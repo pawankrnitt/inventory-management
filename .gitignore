@@ -1,0 +1,14 @@
+# Environment files
+.env
+.env.*
+
+# Python
+backend/venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+backend/inventory.db
+
+# Node
+frontend/node_modules/
+frontend/dist/
